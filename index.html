@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Elite Events</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Arial,sans-serif;background:#f5f5f5}
+header{background:url('banner.jpg') center/cover no-repeat;color:#fff;text-align:center;padding:60px 20px;position:relative}
+header::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.6)}
+header div{position:relative;z-index:1}
+nav{background:#111827;text-align:center;padding:8px}
+nav a{color:#fff;margin:0 10px;text-decoration:none;font-size:.9rem}
+.section{width:90%;max-width:1000px;margin:25px auto}
+.section h2{border-left:4px solid #ff7b00;padding-left:6px;margin-bottom:10px}
+.flex{display:flex;flex-wrap:wrap;gap:15px}
+.card,.testi,.about-box{background:#fff;border-radius:6px;padding:10px;flex:1 1 32%;box-shadow:0 2px 6px rgba(0,0,0,.1);font-size:.9rem}
+.card img{width:100%;border-radius:6px;margin-bottom:6px}
+.booking-wrap{display:flex;flex-wrap:wrap;gap:20px}
+.booking-form{background:#fff;border-radius:6px;padding:12px;flex:1 1 48%}
+input,select,textarea{width:100%;padding:7px;margin-bottom:8px;border:1px solid #ccc;border-radius:4px}
+button{padding:8px;border:none;border-radius:4px;background:#111827;color:#fff}
+.testi img{width:40px;height:40px;border-radius:50%;margin-bottom:8px}
+footer{text-align:center;background:#111827;color:#ccc;padding:10px;margin-top:20px;font-size:.8rem}
+@media(max-width:700px){.card,.testi,.about-box,.booking-form{flex:1 1 100%}}
+</style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Elite Events</h1>
+    <p>Your Event. Our Perfection.</p>
+  </div>
+</header>
+
+<nav>
+  <a href="#events">Events</a>
+  <a href="#book">Book</a>
+  <a href="#testimonials">Testimonials</a>
+  <a href="#about">About</a>
+</nav>
+
+<section class="section" id="events">
+  <h2>Event Services</h2>
+  <div class="flex">
+    <div class="card">
+      <img src="https://www.pingpongmoments.in/blog/wp-content/uploads/2022/09/corporate-events-3.jpg" alt="Corporate Event">
+      <h3>Corporate Events</h3>
+      <p>Meetings, launches & seminars.</p>
+    </div>
+    <div class="card">
+      <img src="https://cdn.goodgallery.com/2d55f5b0-c06c-4345-88fe-578d2b52007c/r/2560/21qktr5b/gorgeous-outdoor-wedding-ceremony-setting.jpg" alt="Wedding Event">
+      <h3>Weddings</h3>
+      <p>Theme decor & full planning.</p>
+    </div>
+    <div class="card">
+      <img src="https://tse1.mm.bing.net/th/id/OIP.4pda5r10CYdLy3bUpf9yEwHaFc?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Party Event">
+      <h3>Private Parties</h3>
+      <p>Birthdays & celebrations.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="book">
+  <h2>Book Your Event</h2>
+  <div class="booking-wrap">
+    <div class="booking-form">
+      <form>
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Email">
+        <input type="tel" placeholder="Phone">
+        <select>
+          <option>Corporate Event</option>
+          <option>Wedding</option>
+          <option>Birthday Party</option>
+        </select>
+        <input type="date">
+        <textarea placeholder="Event details"></textarea>
+        <button>Submit</button>
+      </form>
+    </div>
+    <div class="about-box">
+      <h3>Why Book With Us?</h3>
+      <p>We design, manage & deliver stress-free events.</p>
+      <p>Call: +91-7078236617p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="testimonials">
+  <h2>Testimonials</h2>
+  <div class="flex">
+    <div class="testi">
+      <img src="https://static.toiimg.com/imagenext/toiblogs/photo/blogs/wp-content/uploads/2015/04/Rahul-Gandhi.jpg" alt="Client 1">
+      “Amazing management for our annual meet.”
+      <p>- Rahul</p>
+    </div>
+    <div class="testi">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.Gct0Q9GkJ3s21eez_2uPdwHaJ4?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Client 2">
+      “Our event looked like a dream"
+      <p>- Aditya</p>
+    </div>
+    <div class="testi">
+      <img src="https://tse4.mm.bing.net/th/id/OIP.YRYe2DtATBbpabRg2D6VZgHaHa?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Client 3">
+      “Perfect logistics for our fest.”
+      <p>- College Committee</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <h2>About Us</h2>
+  <div class="flex">
+    <div class="about-box">
+      <h3>Who We Are</h3>
+      <p>Full-service event planners with 6+ years experience.</p>
+    </div>
+    <div class="about-box">
+      <h3>Contact</h3>
+      <p>Delhi, India — info@eliteevents.com</p>
+    </div>
+  </div>
+</section>
+
+<footer>© 2025 Elite Events | Event Management</footer>
+
+</body>
+</html>
